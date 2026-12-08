@@ -46,6 +46,20 @@
     꼭 들어가야 하는 것: let count  function render|const render  addEventListener  textContent  render()
     */
     // 여기에 JavaScript를 작성하세요
+    const btn = document.querySelector('#btn');
+
+    btn.addEventListener('click', function () {
+      console.log('눌렸다');
+    });
+    
+    btn.addEventListener('click', () => {
+      console.log('눌렸다');
+    });
+
+    btn.addEventListener('click', (e) => {
+      console.log(e.target);        
+      console.log(e.type);          
+    });
   </script>
 </body>
 </html>
